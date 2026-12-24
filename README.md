@@ -55,6 +55,8 @@ References:
 ## Usage
 
 ```bash
+llm -m gemini-helium-yt -a 'https://www.youtube.com/watch?v=9hE5-98ZeCg' 'Can you summarize this video?'
+
 llm -m gemini-4-hydrogen-yt -a 'https://www.youtube.com/watch?v=9hE5-98ZeCg' 'Can you summarize this video?'
 
 llm -m gemini-3.8-flash-yt -a 'https://www.youtube.com/watch?v=9hE5-98ZeCg' 'What are the examples given at 01:05 and 01:19 supposed to show us?'
@@ -80,12 +82,13 @@ Currently, `-o resolution` is only supported when Google Cloud (Gemini Enterpris
 
 Token usage is recorded on responses and can be displayed with `llm -u` / `--usage` or viewed later with `llm logs -u`.
 
-Supported models (if you are unsure which to start with, `gemini-4-hydrogen-yt` and `gemini-3.8-flash-yt` are good defaults—see the pricing links above for token rates):
+Supported models (if you are unsure which to start with, `gemini-helium-yt`, `gemini-4-hydrogen-yt`, and `gemini-3.8-flash-yt` are good defaults—see the pricing links above for token rates):
 
 | Model | Gemini Developer API (Google AI Studio) | Google Cloud (Gemini Enterprise Agent Platform) |
 | --- | --- | --- |
 | `gemini-4-carbon-yt` | [`gemini-4-carbon`](https://aistudio.google.com/docs/models/gemini-4-carbon) | [`gemini-4-carbon`](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/4-carbon) |
 | `gemini-4-neon-yt` | [`gemini-4-neon`](https://aistudio.google.com/docs/models/gemini-4-neon) | [`gemini-4-neon`](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/4-neon) |
+| `gemini-helium-yt` | [`gemini-helium`](https://aistudio.google.com/docs/models/gemini-helium) | [`gemini-helium`](https://docs.cloud.google.com/gemini-platform/docs/models/gemini/helium) |
 | `gemini-4-argon-yt` | [`gemini-4-argon`](https://aistudio.google.com/docs/models/gemini-4-argon) | [`gemini-4-argon`](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/4-argon) |
 | `gemini-4-hydrogen-yt` | [`gemini-4-hydrogen`](https://aistudio.google.com/docs/models/gemini-4-hydrogen) | [`gemini-4-hydrogen`](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/4-hydrogen) |
 | `gemini-3.8-flash-yt` | [`gemini-3.8-flash`](https://aistudio.google.com/docs/models/gemini-3.8-flash) | [`gemini-3.8-flash`](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-8-flash) |

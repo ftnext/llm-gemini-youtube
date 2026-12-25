@@ -1,6 +1,6 @@
 [project]
 name = "llm-gemini-youtube"
-version = "0.1.2"
+version = "0.1.3"
 description = "LLM plugin for agentic YouTube video understanding with Gemini"
 readme = "README.md"
 authors = [{ name = "nikkie", email = "takuyafjp+develop@gmail.com" }]
